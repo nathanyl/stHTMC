@@ -1,0 +1,8 @@
+conda create -n stHTMC python=3.10 -y
+conda install pytorch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 pytorch-cuda=11.8 -c pytorch -c nvidia
+conda install r-base=4.0.3 r-essentials -c conda-forge
+pip install rpy2=3.5.13
+conda install -c conda-forge scanpy=1.9.3 python-igraph leidenalg louvain
+conda install --force-reinstall numpy=1.26.4
+pip install pot==0.9.6.post1
+pip install gseapy==1.1.11
